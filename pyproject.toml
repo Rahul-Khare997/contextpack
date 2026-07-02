@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contextpack"
+version = "0.1.0"
+description = "Pack a codebase into a single LLM-ready context file — local-only, secret-redacting, token-budget aware."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Rahul Khare" }]
+keywords = ["llm", "context", "prompt", "codebase", "ai", "redaction", "tokens"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []                      # zero required dependencies
+
+[project.optional-dependencies]
+precise = ["tiktoken>=0.5"]            # exact token counts (optional)
+
+[project.scripts]
+contextpack = "contextpack.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Rahul-Khare997/contextpack"
+
+[tool.setuptools.packages.find]
+where = ["src"]

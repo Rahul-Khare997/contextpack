@@ -1,0 +1,7 @@
+# contextpack ignore file — same syntax spirit as .gitignore (globs, dirs).
+# Lines here are excluded from the packed output.
+
+# examples:
+# secrets/
+# *.env
+# docs/generated/
